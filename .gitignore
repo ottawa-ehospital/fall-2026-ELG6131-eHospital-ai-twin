@@ -1,0 +1,60 @@
+# ── Secrets ───────────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+*.whl
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.Python
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ── Editors / IDEs ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Uploaded / temp files ─────────────────────────────────────────────────────
+uploads/
+tmp/
+temp/
+*.tmp
+
+# ── Build Artifacts ────────────────────────────────────────────────────────────
+*.apk
+*.pptx
+*.log
+logs/
+
+# ── Local state / thread storage ──────────────────────────────────────────────
+flutter_smart_health/backend/
+*.db
+*.db-shm
+*.db-wal
+flutter_smart_health/src/backend/data/*.db*
+flutter_smart_health/whatsapp_threads.json
